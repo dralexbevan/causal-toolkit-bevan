@@ -1,10 +1,15 @@
 # causal-toolkit-bevan
 
+[![Tests](https://github.com/dralexbevan/causal-toolkit-bevan/workflows/Tests/badge.svg)](https://github.com/dralexbevan/causal-toolkit-bevan/actions)
+[![PyPI version](https://badge.fury.io/py/causal-toolkit-bevan.svg)](https://pypi.org/project/causal-toolkit-bevan/)
+
 A Python package for causal inference methods: ATE estimation for randomized experiments, propensity score methods, and meta-learners for conditional average treatment effects (CATE).
 
 Built for ADSP 32029 Causal Models in Data Science (University of Chicago), consolidating the Week 2–5 assignments.
 
 ## Installation
+
+pip install causal-toolkit-bevan
 
 ```bash
 # Clone the repository
